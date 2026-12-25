@@ -1,0 +1,171 @@
+mixed-port: 17897
+allow-lan: false
+mode: rule
+log-level: info
+dns:
+  enable: true
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback:
+  - 8.8.8.8
+  - 1.1.1.1
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+proxies:
+- name: 🇯🇵[JP]Tokyo01-a
+  type: anytls
+  server: jp01a.t11-a.app
+  port: 35551
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo02-a
+  type: anytls
+  server: jp02a.t11-a.app
+  port: 35552
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo03-a
+  type: anytls
+  server: jp03a.t11-a.app
+  port: 35553
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo04-a
+  type: anytls
+  server: jp04a.t11-a.app
+  port: 35554
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo05-a
+  type: anytls
+  server: jp05a.t11-a.app
+  port: 35555
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo06-a
+  type: anytls
+  server: jp06a.t11-a.app
+  port: 35556
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo07-a
+  type: anytls
+  server: jp07a.t11-a.app
+  port: 35557
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo08-a
+  type: anytls
+  server: jp08a.t11-a.app
+  port: 35558
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo09-a
+  type: anytls
+  server: jp09a.t11-a.app
+  port: 35559
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: 🇯🇵[JP]Tokyo10-a
+  type: anytls
+  server: jp10a.t11-a.app
+  port: 35561
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+proxy-groups:
+- name: JP-Auto
+  type: url-test
+  proxies:
+  - 🇯🇵[JP]Tokyo01-a
+  - 🇯🇵[JP]Tokyo02-a
+  - 🇯🇵[JP]Tokyo03-a
+  - 🇯🇵[JP]Tokyo04-a
+  - 🇯🇵[JP]Tokyo05-a
+  - 🇯🇵[JP]Tokyo06-a
+  - 🇯🇵[JP]Tokyo07-a
+  - 🇯🇵[JP]Tokyo08-a
+  - 🇯🇵[JP]Tokyo09-a
+  - 🇯🇵[JP]Tokyo10-a
+  url: https://www.gstatic.com/generate_204
+  interval: 120
+  tolerance: 100
+- name: JP-Select
+  type: select
+  proxies:
+  - JP-Auto
+  - 🇯🇵[JP]Tokyo01-a
+  - 🇯🇵[JP]Tokyo02-a
+  - 🇯🇵[JP]Tokyo03-a
+  - 🇯🇵[JP]Tokyo04-a
+  - 🇯🇵[JP]Tokyo05-a
+  - 🇯🇵[JP]Tokyo06-a
+  - 🇯🇵[JP]Tokyo07-a
+  - 🇯🇵[JP]Tokyo08-a
+  - 🇯🇵[JP]Tokyo09-a
+  - 🇯🇵[JP]Tokyo10-a
+rules:
+- MATCH,JP-Select
