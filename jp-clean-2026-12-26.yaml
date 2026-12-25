@@ -1,0 +1,213 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+dns:
+  enable: true
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback:
+  - 8.8.8.8
+  - 1.1.1.1
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+proxies:
+- name: JP-机场-Tokyo01
+  type: anytls
+  server: jp01a.t11-a.app
+  port: 35551
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo02
+  type: anytls
+  server: jp02a.t11-a.app
+  port: 35552
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo03
+  type: anytls
+  server: jp03a.t11-a.app
+  port: 35553
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo04
+  type: anytls
+  server: jp04a.t11-a.app
+  port: 35554
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo05
+  type: anytls
+  server: jp05a.t11-a.app
+  port: 35555
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo06
+  type: anytls
+  server: jp06a.t11-a.app
+  port: 35556
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo07
+  type: anytls
+  server: jp07a.t11-a.app
+  port: 35557
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo08
+  type: anytls
+  server: jp08a.t11-a.app
+  port: 35558
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo09
+  type: anytls
+  server: jp09a.t11-a.app
+  port: 35559
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- name: JP-机场-Tokyo10
+  type: anytls
+  server: jp10a.t11-a.app
+  port: 35561
+  password: 9876dc2e-21c7-46e5-b2ff-c1fb04ae9dc5
+  client-fingerprint: chrome
+  udp: true
+  alpn:
+  - h2
+  - http/1.1
+  sni: ''
+  skip-cert-verify: false
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag
+    short-id: 0d05a12379880183
+  server: jp10.mtf.llc
+  servername: www.softbank.jp
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  name: JP-纯净-家宽-SoftBank-126.72.78.251
+proxy-groups:
+- name: JP-Select
+  type: select
+  proxies:
+  - JP-纯净-Auto
+  - JP-快速-Auto
+  - JP-全部-Auto
+  - DIRECT
+  - JP-纯净-家宽-SoftBank-126.72.78.251
+  - JP-机场-Tokyo01
+  - JP-机场-Tokyo02
+  - JP-机场-Tokyo03
+  - JP-机场-Tokyo04
+  - JP-机场-Tokyo05
+  - JP-机场-Tokyo06
+  - JP-机场-Tokyo07
+  - JP-机场-Tokyo08
+  - JP-机场-Tokyo09
+  - JP-机场-Tokyo10
+- name: JP-纯净-Auto
+  type: url-test
+  proxies:
+  - JP-纯净-家宽-SoftBank-126.72.78.251
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 5000
+  lazy: false
+- name: JP-快速-Auto
+  type: url-test
+  proxies:
+  - JP-机场-Tokyo08
+  - JP-机场-Tokyo02
+  - JP-机场-Tokyo10
+  - JP-机场-Tokyo04
+  - JP-机场-Tokyo09
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 5000
+  lazy: false
+- name: JP-全部-Auto
+  type: url-test
+  proxies:
+  - JP-纯净-家宽-SoftBank-126.72.78.251
+  - JP-机场-Tokyo01
+  - JP-机场-Tokyo02
+  - JP-机场-Tokyo03
+  - JP-机场-Tokyo04
+  - JP-机场-Tokyo05
+  - JP-机场-Tokyo06
+  - JP-机场-Tokyo07
+  - JP-机场-Tokyo08
+  - JP-机场-Tokyo09
+  - JP-机场-Tokyo10
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 5000
+  lazy: false
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,JP-Select
