@@ -49,6 +49,21 @@ proxies:
   sni: sg-sgp02.altare.global
   skip-cert-verify: true
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP-纯净-家宽-KDDI-113.154.67.10
+  network: tcp
+  port: 23103
+  reality-opts:
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
+  server: 216.144.233.50
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
+  dialer-proxy: FRONT-AUTO
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
@@ -192,6 +207,7 @@ proxy-groups:
   - JP-快速-Auto
   - JP-全部-Auto
   - DIRECT
+  - JP-纯净-家宽-KDDI-113.154.67.10
   - JP-纯净-家宽-SoftBank
   - JP-机场-Tokyo01
   - JP-机场-Tokyo02
@@ -206,10 +222,11 @@ proxy-groups:
 - name: JP-纯净-Auto
   type: url-test
   proxies:
+  - JP-纯净-家宽-KDDI-113.154.67.10
   - JP-纯净-家宽-SoftBank
   url: https://www.gstatic.com/generate_204
   interval: 300
-  timeout: 5000
+  timeout: 10000
   lazy: false
 - name: JP-快速-Auto
   type: url-test
@@ -226,6 +243,7 @@ proxy-groups:
 - name: JP-全部-Auto
   type: url-test
   proxies:
+  - JP-纯净-家宽-KDDI-113.154.67.10
   - JP-纯净-家宽-SoftBank
   - JP-机场-Tokyo01
   - JP-机场-Tokyo02
@@ -239,7 +257,7 @@ proxy-groups:
   - JP-机场-Tokyo10
   url: https://www.gstatic.com/generate_204
   interval: 300
-  timeout: 5000
+  timeout: 10000
   lazy: false
 - name: FRONT-AUTO
   type: url-test
