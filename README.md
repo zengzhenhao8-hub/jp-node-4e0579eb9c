@@ -10,7 +10,7 @@
 
 | 客户端 | 链接 |
 | --- | --- |
-| Clash Verge / mihomo（30 个日本纯净家宽节点） | `https://cdn.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/jp-clean.yaml` |
+| Clash Verge / mihomo（最多 30 个日本纯净家宽节点） | `https://cdn.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/jp-clean.yaml` |
 | Shadowrocket（base64 订阅，直接添加） | `https://cdn.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/jp-shadowrocket.txt` |
 | Shadowrocket 明文 URI 列表 | `https://cdn.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/jp-shadowrocket-uris.txt` |
 | Shadowrocket 用 Clash 格式配置（含代理链定义） | `https://cdn.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/jp-shadowrocket.yaml` |
