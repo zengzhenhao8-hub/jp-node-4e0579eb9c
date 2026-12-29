@@ -1,0 +1,290 @@
+{
+  "generated_at": "2026-12-29T16:16:08Z",
+  "date_shanghai": "2026-12-30",
+  "chain_mode": true,
+  "fronts_alive": [
+    "hy2-1",
+    "hy2-2",
+    "hy2-3",
+    "hy2-4"
+  ],
+  "counts": {
+    "clean_total": 23,
+    "clash_published": 23,
+    "sr_residential": 2,
+    "sr_fast": 8
+  },
+  "clash_nodes": [
+    {
+      "name": "JP-家宽-01-SoftBank-126.235.217.208",
+      "ip": "126.235.217.208",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 0,
+      "delay": 2956,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-02-So-147.192.165.224",
+      "ip": "147.192.165.224",
+      "isp": "So-net Service",
+      "fraud": 2,
+      "delay": 2870,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-03-KDDI-106.177.161.112",
+      "ip": "106.177.161.112",
+      "isp": "KDDI CORPORATION",
+      "fraud": 3,
+      "delay": 2266,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-04-SoftBank-60.93.146.33",
+      "ip": "60.93.146.33",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 3,
+      "delay": 3037,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-05-KDDI-124.209.182.165",
+      "ip": "124.209.182.165",
+      "isp": "DION (KDDI CORPORATION)",
+      "fraud": 3,
+      "delay": 3264,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-06-Internet-220.100.116.143",
+      "ip": "220.100.116.143",
+      "isp": "Internet Initiative Japan Inc.",
+      "fraud": 3,
+      "delay": 3423,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-07-So-223.132.252.176",
+      "ip": "223.132.252.176",
+      "isp": "So-net Service",
+      "fraud": 4,
+      "delay": 2365,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-08-SoftBank-60.73.57.142",
+      "ip": "60.73.57.142",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 4,
+      "delay": 2879,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-09-Cable-123.0.77.229",
+      "ip": "123.0.77.229",
+      "isp": "Cable TV Corporation",
+      "fraud": 4,
+      "delay": 2931,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-10-SoftBank-60.114.227.48",
+      "ip": "60.114.227.48",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 4,
+      "delay": 3061,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-11-JCOM-211.135.74.217",
+      "ip": "211.135.74.217",
+      "isp": "JCOM Co., Ltd.",
+      "fraud": 4,
+      "delay": 3252,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-12-OPTAGE-112.69.10.38",
+      "ip": "112.69.10.38",
+      "isp": "OPTAGE Inc.",
+      "fraud": 5,
+      "delay": 2863,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-13-KDDI-118.156.130.103",
+      "ip": "118.156.130.103",
+      "isp": "KDDI CORPORATION",
+      "fraud": 6,
+      "delay": 2300,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-14-Open-153.210.67.139",
+      "ip": "153.210.67.139",
+      "isp": "Open Computer Network",
+      "fraud": 6,
+      "delay": 2549,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-15-Open-114.159.196.234",
+      "ip": "114.159.196.234",
+      "isp": "Open Computer Network",
+      "fraud": 6,
+      "delay": 3021,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-16-SoftBank-126.25.69.241",
+      "ip": "126.25.69.241",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 7,
+      "delay": 1056,
+      "type": "vmess"
+    },
+    {
+      "name": "JP-家宽-17-SoftBank-60.99.134.36",
+      "ip": "60.99.134.36",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 7,
+      "delay": 2929,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-18-SoftBank-126.187.171.213",
+      "ip": "126.187.171.213",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 7,
+      "delay": 4425,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-19-FreeBit-210.145.57.161",
+      "ip": "210.145.57.161",
+      "isp": "FreeBit Co.,Ltd.",
+      "fraud": 8,
+      "delay": 2984,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-20-KDDI-121.105.65.117",
+      "ip": "121.105.65.117",
+      "isp": "DION (KDDI CORPORATION)",
+      "fraud": 9,
+      "delay": 3071,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-21-KDDI-111.107.47.57",
+      "ip": "111.107.47.57",
+      "isp": "KDDI CORPORATION",
+      "fraud": 9,
+      "delay": 3322,
+      "type": "openvpn"
+    },
+    {
+      "name": "JP-家宽-22-NTT-61.197.79.55",
+      "ip": "61.197.79.55",
+      "isp": "InfoSphere (NTTPC Communications, Inc.)",
+      "fraud": 9,
+      "delay": 3796,
+      "type": "vless"
+    },
+    {
+      "name": "JP-家宽-23-IMIZU-210.235.46.232",
+      "ip": "210.235.46.232",
+      "isp": "IMIZU CABLE NETWORK CO.,LTD.",
+      "fraud": 10,
+      "delay": 3014,
+      "type": "openvpn"
+    }
+  ],
+  "sr_nodes": [
+    {
+      "name": "JP-SR-家宽-01-SoftBank-126.25.69.241",
+      "ip": "126.25.69.241",
+      "isp": "Japan Nation-wide Network of Softbank Corp.",
+      "fraud": 7,
+      "delay": 1056,
+      "kind": "res"
+    },
+    {
+      "name": "JP-SR-家宽-02-NTT-61.197.79.55",
+      "ip": "61.197.79.55",
+      "isp": "InfoSphere (NTTPC Communications, Inc.)",
+      "fraud": 9,
+      "delay": 3796,
+      "kind": "res"
+    },
+    {
+      "name": "JP-SR-备-01-VPN-136.176.200.143",
+      "ip": "136.176.200.143",
+      "isp": "VPN Consumer Taipei, Taiwan",
+      "fraud": 7,
+      "delay": 977,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-02-VPN-136.176.200.132",
+      "ip": "136.176.200.132",
+      "isp": "VPN Consumer Taipei, Taiwan",
+      "fraud": 13,
+      "delay": 969,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-03-Oracle-161.33.59.19",
+      "ip": "161.33.59.19",
+      "isp": "Oracle Corporation",
+      "fraud": 32,
+      "delay": 3068,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-04-Oracle-129.225.187.42",
+      "ip": "129.225.187.42",
+      "isp": "Oracle Corporation",
+      "fraud": 41,
+      "delay": 7490,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-05-Oracle-132.145.119.56",
+      "ip": "132.145.119.56",
+      "isp": "Oracle Public Cloud",
+      "fraud": 52,
+      "delay": 984,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-06-Private-96.62.214.20",
+      "ip": "96.62.214.20",
+      "isp": "Private Customer",
+      "fraud": 56,
+      "delay": 974,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-07-SoftEther-219.100.37.245",
+      "ip": "219.100.37.245",
+      "isp": "SoftEther Corporation",
+      "fraud": 61,
+      "delay": 681,
+      "kind": "fast"
+    },
+    {
+      "name": "JP-SR-备-08-Datacamp-149.88.103.207",
+      "ip": "149.88.103.207",
+      "isp": "Datacamp Limited",
+      "fraud": 69,
+      "delay": 704,
+      "kind": "fast"
+    }
+  ],
+  "extra": {
+    "errors": [
+      "864/freesub@main/output/residential-by-country/clash-JP.yaml"
+    ]
+  }
+}
