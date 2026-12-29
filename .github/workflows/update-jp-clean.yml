@@ -64,6 +64,12 @@ jobs:
 
       - name: Purge jsDelivr cache
         run: |
+          # 等 GitHub 侧同步完成再刷新 CDN，否则 jsDelivr 会再次缓存旧文件
+          sleep 45
           for f in jp-clean.yaml jp-shadowrocket.txt jp-shadowrocket-uris.txt jp-shadowrocket.yaml jp-clean-meta.json; do
+            curl -fsS --retry 2 "https://purge.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/${f}" > /dev/null || true
+          done
+          sleep 20
+          for f in jp-clean.yaml jp-shadowrocket.txt; do
             curl -fsS --retry 2 "https://purge.jsdelivr.net/gh/zengzhenhao8-hub/jp-node-4e0579eb9c@main/${f}" > /dev/null || true
           done
