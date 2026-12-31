@@ -46,19 +46,14 @@ proxies:
   sni: sg-sgp02.altare.global
   skip-cert-verify: true
   udp: true
-- name: JP-SR-家宽-01-SoftBank-126.25.69.241
-  server: 126.25.69.241
-  port: 2082
+- name: JP-SR-家宽-01-Open-153.137.133.180
+  server: 178.157.60.192
+  port: 8446
   udp: true
-  type: vmess
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: www.bing.com
+  type: trojan
+  password: XRFfRVHwDS9knO5G
+  sni: www.microsoft.com
+  skip-cert-verify: true
   dialer-proxy: FRONT-AUTO
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -101,22 +96,45 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   dialer-proxy: FRONT-AUTO
-- client-fingerprint: chrome
+- name: JP-SR-备-03-Oracle-161.33.59.19
+  server: node2.565651.xyz
+  port: 22
+  udp: true
+  type: vless
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
   flow: xtls-rprx-vision
-  name: JP-SR-备-03-Oracle-161.33.59.19
-  network: tcp
-  port: 443
+  tls: true
   reality-opts:
     public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
-    short-id: e295fe30ac8e9c41
-  server: node2.565651.xyz
+    short-id: 814461672b42cf54
   servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  client-fingerprint: chrome
   dialer-proxy: FRONT-AUTO
-- name: JP-SR-备-04-Private-96.62.214.20
+- name: JP-SR-备-04-Oracle-129.225.216.246
+  server: 129.225.216.246
+  port: 2053
+  udp: true
+  type: vless
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  dialer-proxy: FRONT-AUTO
+- name: JP-SR-备-05-Oracle-132.145.119.56
+  server: 132.145.119.56
+  port: 21467
+  udp: true
+  type: vless
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  network: ws
+  ws-opts:
+    path: /
+  dialer-proxy: FRONT-AUTO
+- name: JP-SR-备-06-Private-96.62.214.20
   server: 96.62.214.20
   port: 443
   udp: true
@@ -130,22 +148,8 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
   dialer-proxy: FRONT-AUTO
-- name: JP-SR-备-05-SDCC-103.152.178.63
-  server: 116.206.93.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  servername: www.apple.com
-  client-fingerprint: chrome
-  dialer-proxy: FRONT-AUTO
 - cipher: aes-256-gcm
-  name: JP-SR-备-06-Datacamp-149.88.103.207
+  name: JP-SR-备-07-Datacamp-149.88.103.207
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.103.207
@@ -154,7 +158,7 @@ proxies:
   dialer-proxy: FRONT-AUTO
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: JP-SR-备-07-Nearoute-103.137.215.121
+  name: JP-SR-备-08-Nearoute-103.137.215.121
   network: tcp
   port: 443
   reality-opts:
@@ -167,17 +171,6 @@ proxies:
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
   dialer-proxy: FRONT-AUTO
-- name: JP-SR-备-08-G-85.234.83.253
-  network: tcp
-  port: 443
-  server: 85.234.83.253
-  servername: 85.234.83.253
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  dialer-proxy: FRONT-AUTO
 proxy-groups:
 - name: SR-选择
   type: select
@@ -186,20 +179,20 @@ proxy-groups:
   - SR-快速-Auto
   - FRONT-AUTO
   - DIRECT
-  - JP-SR-家宽-01-SoftBank-126.25.69.241
+  - JP-SR-家宽-01-Open-153.137.133.180
   - JP-SR-家宽-02-NTT-61.197.79.55
   - JP-SR-备-01-VPN-136.176.200.143
   - JP-SR-备-02-VPN-136.176.200.132
   - JP-SR-备-03-Oracle-161.33.59.19
-  - JP-SR-备-04-Private-96.62.214.20
-  - JP-SR-备-05-SDCC-103.152.178.63
-  - JP-SR-备-06-Datacamp-149.88.103.207
-  - JP-SR-备-07-Nearoute-103.137.215.121
-  - JP-SR-备-08-G-85.234.83.253
+  - JP-SR-备-04-Oracle-129.225.216.246
+  - JP-SR-备-05-Oracle-132.145.119.56
+  - JP-SR-备-06-Private-96.62.214.20
+  - JP-SR-备-07-Datacamp-149.88.103.207
+  - JP-SR-备-08-Nearoute-103.137.215.121
 - name: SR-家宽-Auto
   type: url-test
   proxies:
-  - JP-SR-家宽-01-SoftBank-126.25.69.241
+  - JP-SR-家宽-01-Open-153.137.133.180
   - JP-SR-家宽-02-NTT-61.197.79.55
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -212,11 +205,11 @@ proxy-groups:
   - JP-SR-备-01-VPN-136.176.200.143
   - JP-SR-备-02-VPN-136.176.200.132
   - JP-SR-备-03-Oracle-161.33.59.19
-  - JP-SR-备-04-Private-96.62.214.20
-  - JP-SR-备-05-SDCC-103.152.178.63
-  - JP-SR-备-06-Datacamp-149.88.103.207
-  - JP-SR-备-07-Nearoute-103.137.215.121
-  - JP-SR-备-08-G-85.234.83.253
+  - JP-SR-备-04-Oracle-129.225.216.246
+  - JP-SR-备-05-Oracle-132.145.119.56
+  - JP-SR-备-06-Private-96.62.214.20
+  - JP-SR-备-07-Datacamp-149.88.103.207
+  - JP-SR-备-08-Nearoute-103.137.215.121
   url: https://www.gstatic.com/generate_204
   interval: 300
   timeout: 12000
